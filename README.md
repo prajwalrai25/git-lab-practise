@@ -4,4 +4,3 @@ feature branch practise
 Practising github pull request
 Environment: Production
 
-deployment validation enabled
